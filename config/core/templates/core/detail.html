@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1><a href=" {% url 'home'%} " style="color:cyan; text-decoration: none; ">Leaders Academy</a></h1>
+
+
+    <ul>
+       <li>Fullname: {{ student.full_name }}</li>
+       <li>Birthyear: {{ student.birth_year }}</li>
+       <li>Phone_number: {{ student.phone_number }}</li>
+       <li>Course: {{ students.course }}</li>
+       <br>
+    </ul>
+
+
+    
+</body>
+</html>

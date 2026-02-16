@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+</head>
+<body>
+
+    <h1><a href=" {% url 'home'%} " style="color:cyan; text-decoration: none; ">Leaders Academy</a></h1>
+
+    
+    {% for course in courses %}
+    <div>
+        <a href="{% url 'by_course' course.pk%}"><h2>{{ course.name }}</h2></a>
+    </div>
+    {% endfor %}
+
+    {% for student in students %}
+    <ul>
+       <li>Fullname: <a href="{% url 'detail' student.pk %}">{{ student.full_name }}</a></li>
+       <li>Birthyear: {{ student.birth_year }}</li>
+       <li>Phone_number: {{ student.phone_number }}</li>
+       <li>Course: {{ students.course }}</li>
+       <br>
+    </ul>
+    {% endfor %}
+
+
+
+    
+</body>
+</html>
